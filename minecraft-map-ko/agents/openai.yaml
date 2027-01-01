@@ -1,0 +1,4 @@
+interface:
+  display_name: "마인크래프트 맵 한국어 번역"
+  short_description: "Java 월드와 리소스팩의 문맥 추출, 한국어 번역과 QA"
+  default_prompt: "$minecraft-map-ko 로 이 Java 맵의 원문과 번역 범위를 확인하고 한국어 리소스팩을 만들어 검증해 줘."
